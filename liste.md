@@ -2,4 +2,3 @@
 "- Milch" 
 "- Brot" 
 "- Butter" 
-"- Eier" 
